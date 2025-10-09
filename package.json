@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "echo \"No build step required for Node.js app\""
+    "build": "node init && echo \"No build step required for Node.js app\""
   },
   "keywords": [],
   "author": "",
